@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 450" role="img" aria-labelledby="title desc">
+<title id="title">C-arm 투시 시 환자 주변 산란선 개념도</title><desc id="desc">위에서 내려오는 청록색은 직접 X선입니다. 환자 주변에서 노랑과 주황의 띠가 바깥으로 갈수록 옅어지며 상대 산란선 강도를 나타냅니다.</desc>
+<defs><radialGradient id="scatter"><stop offset="0" stop-color="#ffbd6a" stop-opacity=".94"/><stop offset=".47" stop-color="#f5a950" stop-opacity=".45"/><stop offset="1" stop-color="#ffae67" stop-opacity="0"/></radialGradient><linearGradient id="beam" x2="0" y2="1"><stop stop-color="#72e8d7" stop-opacity=".28"/><stop offset="1" stop-color="#72e8d7" stop-opacity=".95"/></linearGradient><clipPath id="floor"><rect x="15" y="0" width="710" height="337"/></clipPath></defs>
+<rect width="740" height="450" rx="24" fill="#102d38"/><g clip-path="url(#floor)">
+<ellipse cx="291" cy="254" rx="315" ry="158" fill="url(#scatter)"/>
+<g fill="none" stroke="#ffc17a"><ellipse cx="291" cy="254" rx="92" ry="46" opacity=".84"/><ellipse cx="291" cy="254" rx="168" ry="85" opacity=".59"/><ellipse cx="291" cy="254" rx="249" ry="125" opacity=".33" stroke-dasharray="5 7"/></g>
+<path d="M260 82H320L341 254H238Z" fill="url(#beam)"/><path d="M290 92V234m-7-10 7 10 7-10" fill="none" stroke="#8ff7e8" stroke-width="3"/>
+</g>
+<rect x="242" y="47" width="96" height="37" rx="9" fill="#d6eeed"/><text x="290" y="72" fill="#102d38" text-anchor="middle">X선관</text>
+<g fill="#d8edeb"><rect x="163" y="278" width="258" height="10" rx="5"/><circle cx="226" cy="258" r="15"/><path d="M244 260q15-29 53-20l59 16 37 3q8 1 10 12H244z"/></g><text x="292" y="318" fill="#ecfffa" text-anchor="middle">환자</text>
+<g fill="none" stroke="#e6f5f2" stroke-width="4"><circle cx="604" cy="161" r="17"/><path d="M604 179v74m0-59-28 43m28-43 26 43m-26 16-20 58m20-58 20 58" stroke-linecap="round"/></g><text x="604" y="335" fill="#ecfffa" text-anchor="middle">시술자</text>
+<text x="37" y="60" fill="#ffcb89">산란선</text><text x="37" y="87" fill="#c6dbe0" font-size="17">환자 중심으로 퍼짐</text>
+<g transform="translate(37 373)"><circle cx="6" cy="7" r="6" fill="#72e8d7"/><text x="21" y="13" fill="#eefdfb">직접 X선</text><circle cx="160" cy="7" r="6" fill="#ffbd6a"/><text x="175" y="13" fill="#eefdfb">상대 산란선 강도</text><path d="M0 45H52" stroke="#ffbd6a" stroke-width="5"/><path d="M65 45h52" stroke="#ffbd6a" stroke-width="5" opacity=".6"/><path d="M130 45h52" stroke="#ffbd6a" stroke-width="5" opacity=".27"/><text x="196" y="51" fill="#eefdfb">높음에서 낮음</text></g>
+<style>text{font-family:system-ui,sans-serif;font-size:20px;font-weight:650}</style></svg>
